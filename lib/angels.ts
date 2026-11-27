@@ -51,7 +51,7 @@ export const angels: Angel[] = [
   },
   {
     slug: "shamshel", number: "04", name: "SHAMSHEL", title: "CUARTO ÁNGEL", kind: "CEFALÓPODO / HUMANOIDE", accent: "#c66bd3",
-    image: "https://www.nicepng.com/png/detail/240-2401936_shamshel-neon-genesis-evangelion-shamshel.png",
+    image: "/angels/shamshel-transparent.png",
     imageAlt: "Shamshel de cuerpo completo con sus largos tentáculos de energía",
     summary: "Un Ángel alargado que atacó Tokyo-3 poco después de Sachiel. Sus látigos de energía podían atravesar el blindaje y cortar el cable umbilical de un Evangelion.",
     profile: [["DESIGNACIÓN", "Cuarto Ángel"], ["CLASIFICACIÓN", "Cefalópodo / humanoide"], ["UBICACIÓN", "Odawara, aproximación a Tokyo-3"], ["ESTADO", "Destruido; cuerpo recuperado"], ["EVA ENFRENTADA", "Unidad-01"], ["RESULTADO", "Núcleo perforado"]],
@@ -106,7 +106,7 @@ export const angels: Angel[] = [
   },
   {
     slug: "matarael", number: "09", name: "MATARAEL", title: "NOVENO ÁNGEL", kind: "ARÁCNIDO", accent: "#b4a248",
-    image: "https://www.pngkey.com/png/detail/942-9426949_evangelion-angel-neon-genesis-evangelion-matarael.png",
+    image: "/angels/matarael-transparent.png",
     imageAlt: "Matarael de cuerpo completo con patas largas y varios ojos",
     summary: "Un Ángel arácnido que aprovechó un apagón para atacar el GeoFront. Su secreción corrosiva atravesó varias capas del blindaje de NERV.",
     profile: [["DESIGNACIÓN", "Noveno Ángel"], ["CLASIFICACIÓN", "Arácnido"], ["UBICACIÓN", "GeoFront / Tokyo-3"], ["ESTADO", "Destruido"], ["EVAS ENFRENTADAS", "Unidades-00, -01 y -02"], ["RESULTADO", "Núcleo alcanzado por disparos"]],
@@ -150,7 +150,7 @@ export const angels: Angel[] = [
   },
   {
     slug: "bardiel", number: "13", name: "BARDIEL", title: "DECIMOTERCER ÁNGEL", kind: "INFECCIÓN BIOLÓGICA", accent: "#8b9eaa",
-    image: "https://www.pngitem.com/pimgs/m/261-2613628_neon-genesis-evangelion-bardiel-hd-png-download.png",
+    image: "/angels/bardiel-transparent.png",
     imageAlt: "Bardiel de cuerpo completo en forma humanoide invasora",
     summary: "Un organismo parasitario que infectó a la Unidad-03 durante su traslado a Japón. La unidad fue enviada a Matsushiro para una prueba de activación sin que NERV detectara la infección a tiempo.",
     profile: [["DESIGNACIÓN", "Decimotercer Ángel"], ["CLASIFICACIÓN", "Parásito biológico"], ["UBICACIÓN", "Unidad-03 / Matsushiro"], ["ESTADO", "Destruido"], ["EVA ENFRENTADAS", "Unidad-03 y Unidad-01"], ["RESULTADO", "Intervención del Dummy Plug"]],
